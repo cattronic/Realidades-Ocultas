@@ -130,7 +130,7 @@ a {
 @media (max-width: 900px) {
 
     .nav {
-        width: calc(100% - 30px);
+        width: calc(100% - 50px);
         margin: 15px;
         padding: 12px 5%;
         gap: 12px;
@@ -187,4 +187,13 @@ a {
         display: inline-block;
         text-align: center;
     }
+
+}
+
+@media (max-width: 400px) {
+    
+    .logo img{
+        width: 150px;
+    }
+
 }

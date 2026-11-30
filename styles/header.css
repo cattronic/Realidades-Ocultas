@@ -81,4 +81,25 @@
         font-size: 50px;
     }
 
+    .inicio-content p{
+        width: 50%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .inicio{
+        height: 100px;
+        
+    }
+
+    .inicio-content{
+        background-color: var(--verdeoscuro);
+    }
+
+    .inicio-content h1{
+        font-size: 40px;
+    }
+    
 }

@@ -63,3 +63,9 @@
 .tarjeta-transmedia p {
     font-size: 0.95rem;
 }
+
+@media (max-width: 500px){
+    .transmedia-grid{
+        flex-direction: column;
+    }
+}

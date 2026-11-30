@@ -85,7 +85,7 @@
 
 .chcuatro{
     display: flex;
-    justify-content: flex-start;
+
 }
 
 .character div a{
@@ -119,3 +119,4 @@
     }
     
 }
+
