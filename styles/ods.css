@@ -258,3 +258,28 @@
     }
 
 }
+
+@media (max-width: 450px) {
+
+    .apertura{
+        width: 100%;
+        padding: 10px;
+    }
+    
+    .metaods{
+        width: 100%;
+        gap: 30px;
+    }
+
+    .how{
+        width: 100%;
+        padding: 10px;
+    }
+    .ho{
+        width: 70%;
+    }
+    .w{
+        width: 30%;
+    }
+
+}

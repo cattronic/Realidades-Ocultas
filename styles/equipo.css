@@ -208,3 +208,16 @@
     color: var(--texto-secundario);
     line-height: 1.5;
 }
+
+@media (max-width: 600px) {
+
+    .equipo-grid{
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .tarjeta-equipo {
+        width: 100px;
+    }
+
+}

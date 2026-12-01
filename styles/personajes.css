@@ -120,3 +120,17 @@
     
 }
 
+@media (max-width: 450px) {
+    
+    .personajestodos{
+        gap: 10px;
+        width: 100%;
+    }
+
+    .character{
+        width: 100%;
+        gap: 10px;
+    }
+
+}
+

@@ -76,6 +76,16 @@
 
 
 @media (max-width: 600px) {
+
+    .inicio {
+        background-color: var(--verdeoscuro);
+        height: 300px;
+    }
+
+    .inicio-content{
+        margin-top: 100px;
+        margin-left: 20px;
+    }
     
     .inicio-content h1{
         font-size: 50px;
@@ -84,17 +94,15 @@
     .inicio-content p{
         width: 50%;
     }
+    
 
 }
 
-@media (max-width: 400px) {
+@media (max-width: 450px) {
 
     .inicio{
         height: 100px;
-        
-    }
-
-    .inicio-content{
+        background-image: none;
         background-color: var(--verdeoscuro);
     }
 

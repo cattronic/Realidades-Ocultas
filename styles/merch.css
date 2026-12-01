@@ -160,3 +160,15 @@
     font-weight: 700;
     color: var(--verdelimon);
 }
+
+@media (max-width: 900px) {
+    .merch-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .input-cantidad {
+        width: 50px;
+
+    }
+
+}
