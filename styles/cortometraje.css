@@ -31,10 +31,18 @@
     flex-direction: column;
     justify-content: center;
     gap: 20px;
+    p{
+        color: var(--verdeoscuro);
+        font-size: 15px;
+    }
 }
 
 .infocortouno h2{
     font-size: 60px;
+    color: var(--verdeoscuro);
+    strong{
+        color: var(--blanco);
+    }
 }
 
 .infocortouno button{

@@ -1,136 +1,195 @@
-:root{
+:root {
     --verdeoscuro: #081910;
     --verdelimon: #A9ED3D;
     --verdesuave: #34CD3F;
-    --rojo: #EE42217;
+    --rojo: #EE4221;
     --blanco: #FFFFFF;
 }
 
-.personajes{
+.personajes {
     width: 100%;
-
     min-height: 50vh;
     background-image: url('../elementos pagina web diseño/fondos/fondo personajes.svg');
     background-size: cover;
     background-position: center;
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
     align-items: center;
     justify-content: center;
     gap: 40px;
-    padding: 30px;
+    padding: 40px 20px;
+    box-sizing: border-box;
 }
 
-.partedos{
+.partedos {
     color: var(--blanco);
-    width: 70%;
+    width: min(70%, 1000px);
     padding: 30px;
     display: flex;
     flex-direction: column;
     gap: 13px;
-
-    border: 0.5px solid var(--verdelimon);
+    border: 1px solid var(--verdelimon);
     background-color: var(--verdeoscuro);
+    box-sizing: border-box;
 }
 
-.partedos strong{
+.partedos strong {
     color: var(--verdelimon);
+    letter-spacing: 0.05em;
 }
 
-.partedos h2{
+.partedos h2 {
     color: var(--blanco);
-    font-size: 50px;
+    font-size: clamp(1.8rem, 4vw, 3.1rem);
+    line-height: 1.15;
+    margin: 0;
 }
 
-.personajestodos{
-    width: 80%;
+.partedos p {
+    margin: 0;
+}
+
+.personajestodos {
+    width: min(85%, 1150px);
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: center;
-
+    gap: 20px;
 }
 
-.character{
-    gap: 20%;   
+.character {
+    flex: 1 1 0;
+    max-width: 260px;
     padding: 5px;
-    width: 250px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-
+    justify-content: flex-start;
+    gap: 16px;
     font-size: 14px;
+    transition: transform 0.3s ease;
 }
 
-.character img{
-    width: 80%;
+.character:hover {
+    transform: translateY(-5px);
 }
 
-.character div{
-    width: 200px;
-    height: 130px;
+.character img {
+    width: 82%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.character:hover img {
+    transform: scale(1.03);
+}
+
+.character div {
+    width: 100%;
+    min-height: 135px;
     text-align: center;
-    padding: 10px;
+    padding: 14px 12px;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    gap: 13px;
-
-    border: 0.5px solid var(--verdelimon);
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--verdelimon);
     border-radius: 5px;
     background-color: var(--verdeoscuro);
     color: var(--blanco);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.chcuatro{
-    display: flex;
-
+.character:hover div {
+    border-color: var(--verdesuave);
 }
 
-.character div a{
+.character div p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Centra verticalmente el enlace en el 4to personaje si no lleva párrafo */
+.chcuatro div:has(> a:only-child) {
+    justify-content: center;
+}
+
+.character div a {
     color: var(--verdelimon);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.character div a:hover,
+.character div a:focus-visible {
+    color: var(--verdesuave);
+    text-decoration: underline;
+    transform: translateX(3px);
 }
 
 @media (max-width: 900px) {
-    
-    .personajestodos{
-        flex-direction: column;
+    .partedos {
+        width: 90%;
+        padding: 24px;
+    }
 
+    .personajestodos {
+        width: 90%;
+        flex-direction: column;
         gap: 20px;
     }
 
-    .character{
-
+    .character {
         width: 100%;
-
+        max-width: none;
         flex-direction: row;
+        align-items: center;
+        gap: 16px;
     }
 
-    .character div{
+    .character img {
+        width: 120px;
+        flex-shrink: 0;
+    }
+
+    .character div {
         width: 100%;
+        min-height: 120px;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .chcuatro div:has(> a:only-child) {
+        align-items: center;
     }
 }
 
-@media (max-width: 600px) {
-
-    .character div{
-        height: 155px;
+@media (max-width: 480px) {
+    .personajes {
+        padding: 28px 14px;
+        gap: 24px;
     }
-    
-}
 
-@media (max-width: 450px) {
-    
-    .personajestodos{
-        gap: 10px;
+    .partedos,
+    .personajestodos {
         width: 100%;
     }
 
-    .character{
-        width: 100%;
-        gap: 10px;
+    .character {
+        gap: 12px;
     }
 
-}
+    .character img {
+        width: 95px;
+    }
 
+    .character div {
+        min-height: 110px;
+        padding: 12px;
+        font-size: 13px;
+    }
+}

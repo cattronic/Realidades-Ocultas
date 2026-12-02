@@ -1,71 +1,113 @@
-:root{
+:root {
     --verdeoscuro: #081910;
     --verdelimon: #A9ED3D;
     --verdesuave: #34CD3F;
-    --rojo: #EE42217;
+    --rojo: #EE4221; /* Corregido: era #EE42217 (7 dígitos inválidos) */
     --blanco: #FFFFFF;
 }
 
-.encabezado-seccion{
+.encabezado-seccion {
     margin-top: 30px;
-}
-
-.transmedia-grid {
-    display: flex;
-    gap: 30px;
-    margin-bottom: 20px;
-    margin-left: 10%;
-    margin-right: 10%;
+    margin-bottom: 30px;
+    margin-inline: 10%;
+    color: var(--blanco);
 }
 
 .titulo-trans {
     font-size: 2rem;
     font-weight: bold;
     margin-bottom: 10px;
-    color: var(--blanco) !important;
+    line-height: 1.2;
+    color: var(--blanco);
 }
 
-.titulo-trans strong{
+.titulo-trans strong {
     color: var(--verdelimon);
 }
 
+.transmedia-grid {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    margin-inline: 10%;
+}
+
 .tarjeta-transmedia {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
     padding: 30px;
     background: var(--verdeoscuro);
     color: var(--blanco);
     border: 2px solid var(--verdelimon);
-    border-radius: 50px;
-    transition: 
-        background 0.3s ease, 
-        border-color 0.3s ease, 
+    border-radius: 32px; /* Más equilibrado en tarjetas; usa 50px si prefieres bordes muy redondeados */
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease,
         transform 0.3s ease;
 }
-
-.tarjeta-transmedia:hover {
-    background: var(--verdelimon);
-    border-color: var(--verdelimon);
-    color: var(--verdeoscuro);
-    transform: translateY(-5px);
-    .transmedia-numero{
-        color: var(--verdeoscuro);
-    }
-}
-
-
 
 .transmedia-numero {
     display: block;
     margin-bottom: 20px;
     color: var(--verdelimon);
     font-size: 2rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.tarjeta-transmedia h3 {
+    margin-bottom: 10px;
+    font-size: 1.35rem;
 }
 
 .tarjeta-transmedia p {
     font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    flex-grow: 1; /* Empuja el enlace al fondo para alinear ambas tarjetas */
 }
 
-@media (max-width: 500px){
-    .transmedia-grid{
+.transmedia-enlace {
+    display: inline-block;
+    width: fit-content;
+    color: var(--verdelimon);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.transmedia-enlace:hover,
+.transmedia-enlace:focus-visible {
+    text-decoration: underline;
+    transform: translateX(4px);
+}
+
+/* Estados hover / focus en la tarjeta */
+.tarjeta-transmedia:hover,
+.tarjeta-transmedia:focus-within {
+    background: var(--verdelimon);
+    border-color: var(--verdelimon);
+    color: var(--verdeoscuro);
+    transform: translateY(-5px);
+}
+
+.tarjeta-transmedia:hover .transmedia-numero,
+.tarjeta-transmedia:focus-within .transmedia-numero,
+.tarjeta-transmedia:hover .transmedia-enlace,
+.tarjeta-transmedia:focus-within .transmedia-enlace {
+    color: var(--verdeoscuro);
+}
+
+@media (max-width: 768px) {
+    .encabezado-seccion,
+    .transmedia-grid {
+        margin-inline: 5%;
+    }
+
+    .transmedia-grid {
         flex-direction: column;
+        gap: 20px;
     }
 }
