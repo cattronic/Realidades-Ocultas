@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,41 +26,35 @@
     <title>Realidades Ocultas</title>
 </head>
 <body>
-    
+
     <!--================================================
     ================_ºApertura-Navº_================
     ================================================-->
-
-<nav class="nav" id="nav">
-
-    <a href="#inicio" class="logo">
-        <img src="elementos pagina web diseño/navbar/logo.png" alt="Realidades Ocultas">
-    </a>
-
-    <button class="menu-toggle" id="menu-toggle"
-        type="button" aria-label="Abrir menú"
-        aria-expanded="false" aria-controls="nav-menu">
-        <img src="https://img.icons8.com/?size=100&id=rMbrahPKXB5u&format=png&color=a9ed3d" alt="">
-    </button>
-
-    <div class="nav-menu" id="nav-menu">
-
-        <div class="nav-enlaces">
-            <a href="#cortometraje">Cortometraje</a>
-            <a href="#personajes">Personajes</a>
-            <a href="#investigacion">Investigación</a>
-            <a href="#transmedia">Transmedia</a>
-            <a href="#equipo">Equipo</a>
-        </div>
-
-        <a href="#numayuda" class="boton-explorar">
-            <span class="numayuda">#106</span>
+    <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="logo">
+            <img src="elementos pagina web diseño/navbar/logo.png" alt="Realidades Ocultas">
         </a>
 
-    </div>
+        <button class="menu-toggle" id="menu-toggle"
+            type="button" aria-label="Abrir menú"
+            aria-expanded="false" aria-controls="nav-menu">
+            <img src="https://img.icons8.com/?size=100&id=rMbrahPKXB5u&format=png&color=a9ed3d" alt="" aria-hidden="true">
+        </button>
 
-</nav>
+        <div class="nav-menu" id="nav-menu">
+            <ul class="nav-enlaces">
+                <li><a href="#cortometraje">Cortometraje</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+                <li><a href="#investigacion">Investigación</a></li>
+                <li><a href="#transmedia">Transmedia</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+            </ul>
 
+            <a href="#numayuda" class="boton-explorar" aria-label="Línea de ayuda #106">
+                <span class="numayuda">#106</span>
+            </a>
+        </div>
+    </nav>
     <!--================================================
     ================_ºCierre-Navº_================
     ================================================-->
@@ -68,21 +62,20 @@
     <!--================================================
     ================_ºApertura-Headerº_================
     ================================================-->
-    <header class="inicio">
+    <header class="inicio" id="inicio">
         <div class="inicio-content">
-            <button>
+            <button type="button">
                 <strong>Un proyecto transmedia</strong>
             </button>
 
             <h1>REALIDADES<br> <strong>OCULTAS</strong></h1>
 
             <p>Detrás de cada historia existe una realidad que merece ser<br> escuchada.</p>
-            <a href="">
-                <button>
+            <a href="#cortometraje">
+                <button type="button">
                     <strong>Explorar el proyecto</strong>
                 </button>
             </a>
-            
         </div>
     </header>
     <!--================================================
@@ -101,10 +94,10 @@
         <!--Cierre-del-header-->
 
         <!--Sección-del-cortometraje-->
-        <section class="cortometraje">
+        <section class="cortometraje" id="cortometraje">
             <div class="infoscorto">
                 <div class="infocortouno">
-                    <button>
+                    <button type="button">
                         01 / La historia
                     </button>
                     <h2>
@@ -116,7 +109,7 @@
                 </div>
 
                 <div class="infocortodos">
-                    <video src="elementos pagina web diseño/vid/teaser final.mp4" class="video"></video>
+                    <video src="elementos pagina web diseño/vid/teaser final.mp4" class="video" controls></video>
                     <div class="dequevaestamondaa">
                         <h2>
                             ¿Qué hay detrás de la historia?
@@ -125,7 +118,7 @@
                             Una aproximación narrativa a las experiencias, los contextos y las consecuencias relacionadas con el consumo de sustancias psicoactivas.
                         </p>
 
-                        <button>
+                        <button type="button">
                             Disponible en youtube
                         </button>
                     </div>
@@ -135,7 +128,7 @@
         <!--Cierre-del-cortometraje-->
 
         <!--Sección-de-personajes-->
-        <section class="personajes" id="expedientes">
+        <section class="personajes" id="personajes">
             <div class="partedos">
                 <p><strong>02/Las personas</strong></p>
                 <h2>Detrás de cada historia</h2>
@@ -145,7 +138,7 @@
             <div class="personajestodos">
                 <!--Personaje-uno-->
                 <div class="chuno character">
-                    <img src="elementos pagina web diseño/fichas de personajes/formato nicolas-8.png" alt="">
+                    <img src="elementos pagina web diseño/fichas de personajes/formato nicolas-8.png" alt="Nicolas">
                     <div>
                         <p>Una historia marcada por decisiones que transformaron su realidad.</p>
                         <a href="claveexpedientes/personaje1/personaje1.html">Descubre su historia →</a>
@@ -155,7 +148,7 @@
 
                 <!--Personaje-dos-->
                 <div class="chdos character">
-                    <img src="elementos pagina web diseño/fichas de personajes/formato daniel-8.png" alt="">
+                    <img src="elementos pagina web diseño/fichas de personajes/formato daniel-8.png" alt="Daniel">
                     <div>
                         <p>Una historia marcada por decisiones que transformaron su realidad.</p>
                         <a href="claveexpedientes/personaje2/personaje2.html">Descubre su historia →</a>
@@ -165,7 +158,7 @@
 
                 <!--Personaje-tres-->
                 <div class="chtres character">
-                    <img src="elementos pagina web diseño/fichas de personajes/formato laura-8.png" alt="">
+                    <img src="elementos pagina web diseño/fichas de personajes/formato laura-8.png" alt="Laura">
                     <div>
                         <p>
                             Una experiencia que revela aquello que muchas veces no se cuenta.
@@ -177,7 +170,7 @@
 
                 <!--Personaje-cuatro-->
                 <div class="chcuatro character">
-                    <img src="elementos pagina web diseño/fichas de personajes/formato oculto-8.png" alt="">
+                    <img src="elementos pagina web diseño/fichas de personajes/formato oculto-8.png" alt="Expediente oculto">
                     <div>
                         <a href="claveexpedientes/personaje4/personaje4.html">Descubre su historia →</a>
                     </div>
@@ -188,7 +181,7 @@
         <!--Cierre-de-personajes-->
 
         <!--Sección-de-la-ODS-->
-        <section class="ods">
+        <section class="ods" id="investigacion">
             <div class="apertura">
                 <div class="arribaapertura fuga" id="fuga">
                     <p>Expediente confidencial</p>
@@ -208,11 +201,11 @@
                                 </p>
                             </div>
                             <div>
-                                <img src="elementos pagina web diseño/elementos ods/ods foto.png" alt="">
+                                <img src="elementos pagina web diseño/elementos ods/ods foto.png" alt="ODS 3.5">
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="golpeseguro">
                         <div class="Problematica divods">
                             <div class="problematica-texto">
@@ -245,16 +238,15 @@
                                 </p>
                                 <h2>Prevención y apoyo</h2>
                                 <p>
-                                    La información responsable, la prevención y el acceso oportuno a atención profesional ayudan a construir entornos de apoyo.                                
+                                    La información responsable, la prevención y el acceso oportuno a atención profesional ayudan a construir entornos de apoyo.
                                 </p>
                             </div>
-
                         </div>
                     </div>
                 </div>
 
-                <div class="abajoapertura fuga" id="fuga">
-                    <button id="apertura"><strong>Expediente</strong></button>
+                <div class="abajoapertura fuga" id="fuga-abajo">
+                    <button type="button" id="apertura"><strong>Expediente</strong></button>
                     <p>Abre el expediente para abrir la investigación</p>
                 </div>
             </div>
@@ -262,12 +254,12 @@
         <!--Cierre-del-ods-->
 
         <!--Sección-de-mercha-->
-        <section class="mercha">
+        <section class="mercha" id="merch">
             <div class="encabezado-seccion">
                 <p class="etiqueta">03.5 / Soporte Fisico</p>
                 <h2>Merchandising Oficial</h2>
                 <p>
-                    Lleva parte de la historia contigo. Cada producto apoya la<br> 
+                    Lleva parte de la historia contigo. Cada producto apoya la<br>
                     difusión y el acceso a recursos de ayuda de Realidades Ocultas.
                 </p>
             </div>
@@ -276,13 +268,13 @@
                 <!-- Producto 1: Saco -->
                 <article class="tarjeta-merch">
                     <div class="merch-imagen">
-                        <img src="elementos pagina web diseño/mercha/buso-100.jpg" alt="">
+                        <img src="elementos pagina web diseño/mercha/buso-100.jpg" alt="Saco con Capucha">
                     </div>
                     <div class="merch-info">
                         <h3>Saco con Capucha</h3>
                         <p class="precio">$ 85.000 COP</p>
                         <p class="descripcion-producto">Diseño exclusivo bordado con la identidad del proyecto.</p>
-                        
+
                         <div class="contador-container">
                             <label for="cant-saco">Cantidad:</label>
                             <input type="number" id="cant-saco" class="input-cantidad" min="0" value="0" data-precio="85000">
@@ -293,13 +285,13 @@
                 <!-- Producto 2: Taza Mágica -->
                 <article class="tarjeta-merch">
                     <div class="merch-imagen">
-                        <img src="elementos pagina web diseño/mercha/pocillo magico-100.jpg" alt="">
+                        <img src="elementos pagina web diseño/mercha/pocillo magico-100.jpg" alt="Taza Mágica">
                     </div>
                     <div class="merch-info">
                         <h3>Taza Mágica</h3>
                         <p class="precio">$ 35.000 COP</p>
                         <p class="descripcion-producto">Revela un mensaje oculto al verter líquido caliente.</p>
-                        
+
                         <div class="contador-container">
                             <label for="cant-taza">Cantidad:</label>
                             <input type="number" id="cant-taza" class="input-cantidad" min="0" value="0" data-precio="35000">
@@ -310,13 +302,13 @@
                 <!-- Producto 3: Bolsa de tela -->
                 <article class="tarjeta-merch">
                     <div class="merch-imagen">
-                        <img src="elementos pagina web diseño/mercha/tote bag-100.jpg" alt="">
+                        <img src="elementos pagina web diseño/mercha/tote bag-100.jpg" alt="Bolsa de Tela">
                     </div>
                     <div class="merch-info">
                         <h3>Bolsa de Tela (Tote Bag)</h3>
                         <p class="precio">$ 25.000 COP</p>
                         <p class="descripcion-producto">Lona ecológica resistente con el manifiesto impreso.</p>
-                        
+
                         <div class="contador-container">
                             <label for="cant-bolsa">Cantidad:</label>
                             <input type="number" id="cant-bolsa" class="input-cantidad" min="0" value="0" data-precio="25000">
@@ -337,7 +329,7 @@
         <!--Cierre-de-mercha-->
 
         <!--Sección-de-transmedia-->
-        <section class="transmedia">
+        <section class="transmedia" id="transmedia">
             <div class="encabezado-seccion">
                 <h2 class="titulo-trans">Una Historia Que<br> <strong>Trasciende</strong> La<br> Pantalla</h2>
                 <p>
@@ -354,7 +346,7 @@
                         Conoce a los personajes a través de sus
                         publicaciones, experiencias y pistas.
                     </p>
-                    <a href="https://www.instagram.com/realidades__ocultas_?mdxt=bW5kMDRyYnZuYnE5">Explorar Instagram →</a>
+                    <a href="https://www.instagram.com/realidades__ocultas_?mdxt=bW5kMDRyYnZuYnE5" target="_blank" rel="noopener noreferrer">Explorar Instagram →</a>
                 </article>
 
                 <article class="tarjeta-transmedia">
@@ -364,14 +356,14 @@
                         Descubre la experiencia audiovisual y
                         profundiza en la historia del cortometraje.
                     </p>
-                    <a href="#">Ver contenido audiovisual →</a>
+                    <a href="#cortometraje">Ver contenido audiovisual →</a>
                 </article>
             </div>
         </section>
         <!--Cierre-de-transmedia-->
 
         <!--Sección-de-creditos-->
-        <section class="creditos">
+        <section class="creditos" id="equipo">
             <div class="encabezado-seccion-dos">
                 <p class="etiquetatres">05 / CRÉDITOS</p>
                 <h2 class="equipodetras">Detrás de Realidades Ocultas</h2>
@@ -385,19 +377,17 @@
                 <!-- Tarjeta 1 -->
                 <article class="tarjeta-equipo">
                     <div class="tarjeta-interna">
-                        <!-- CARA FRONTAL: Foto y datos principales -->
-                        <img src="elementos pagina web diseño/fotos integrantes/foto jose.png" alt="">
+                        <img src="elementos pagina web diseño/fotos integrantes/foto jose.png" alt="Jose">
                     </div>
-                        <!-- CARA TRASERA: Información extra o Redes Sociales -->
-                        <div class="cara trasera">
-                            <h3>Portafolio y contacto</h3>
-                        </div>
+                    <div class="cara trasera">
+                        <h3>Portafolio y contacto</h3>
+                    </div>
                 </article>
 
                 <!-- Tarjeta 2 -->
                 <article class="tarjeta-equipo">
                     <div class="tarjeta-interna">
-                        <img src="elementos pagina web diseño/fotos integrantes/foto gissel.png" alt="">
+                        <img src="elementos pagina web diseño/fotos integrantes/foto gissel.png" alt="Gissel">
                     </div>
                     <div class="cara trasera">
                         <h3>Portafolio y contacto</h3>
@@ -407,17 +397,17 @@
                 <!-- Tarjeta 3 -->
                 <article class="tarjeta-equipo">
                     <div class="tarjeta-interna">
-                                <img src="elementos pagina web diseño/fotos integrantes/foto kevin.png" alt="">
-                        </div>
-                        <div class="cara trasera">
-                            <h3>Portafolio y Contacto</h3>
-                        </div>
+                        <img src="elementos pagina web diseño/fotos integrantes/foto kevin.png" alt="Kevin">
+                    </div>
+                    <div class="cara trasera">
+                        <h3>Portafolio y Contacto</h3>
+                    </div>
                 </article>
 
                 <!-- Tarjeta 4 -->
                 <article class="tarjeta-equipo">
                     <div class="tarjeta-interna">
-                        <img src="elementos pagina web diseño/fotos integrantes/foto juan.png" alt="">
+                        <img src="elementos pagina web diseño/fotos integrantes/foto juan.png" alt="Juan">
                     </div>
                     <div class="cara trasera">
                         <h3>Portafolio y Contacto</h3>
@@ -427,10 +417,10 @@
                 <!-- Tarjeta 5 -->
                 <article class="tarjeta-equipo">
                     <div class="tarjeta-interna">
-                            <img src="elementos pagina web diseño/fotos integrantes/foto daniela.png" alt="">                        
+                        <img src="elementos pagina web diseño/fotos integrantes/foto daniela.png" alt="Daniela">
                     </div>
                     <div class="cara trasera">
-                            <h3>Portafolio</h3>
+                        <h3>Portafolio</h3>
                     </div>
                 </article>
             </div>
@@ -442,7 +432,7 @@
         </div>
 
         <!--Sección-de-ayuda-->
-        <section class="ayuda">
+        <section class="ayuda" id="numayuda">
             <div class="ayuda-contenido">
                 <div class="ayuda-texto">
                     <p class="etiquetados"><strong>INFORMACIÓN Y ORIENTACIÓN</strong></p>
@@ -461,7 +451,6 @@
                 <div>
                     <img src="elementos pagina web diseño/personaje 106/106 personaje-8.png" alt="Ayuda">
                 </div>
-
             </div>
         </section>
         <!--Cierre-de-ayuda-->
@@ -472,17 +461,19 @@
     ================================================-->
 
     <footer>
-
-        <img src="elementos pagina web diseño/elementos pie de pagina/-contacto- pie de pagina.png" alt="">
+        <img src="elementos pagina web diseño/elementos pie de pagina/-contacto- pie de pagina.png" alt="Contacto">
         <div>
-            <img src="elementos pagina web diseño/elementos pie de pagina/instagram.png" alt="">
-            <img src="elementos pagina web diseño/elementos pie de pagina/youtube.png" alt="">
+            <a href="https://www.instagram.com/realidades__ocultas_?mdxt=bW5kMDRyYnZuYnE5" target="_blank" rel="noopener noreferrer">
+                <img src="elementos pagina web diseño/elementos pie de pagina/instagram.png" alt="Instagram">
+            </a>
+            <a href="#cortometraje" aria-label="YouTube">
+                <img src="elementos pagina web diseño/elementos pie de pagina/youtube.png" alt="YouTube">
+            </a>
         </div>
 
         <p>
             © 2026 Realidades Ocultas. Todos los derechos reservados.
         </p>
-
     </footer>
 
     <script src="scripts/nav.js"></script>
