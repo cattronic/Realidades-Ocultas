@@ -134,6 +134,7 @@
 }
 
 .how{
+    color: var(--verdeoscuro);
     width: 500px;
     text-align: center;
     display: flex;
