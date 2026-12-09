@@ -3,611 +3,509 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellos no tienen voz</title>
 
-    <!-- Tipografía -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
-
-    <!--================================================
-    ================_ºLista de estilosº_================
-    ================================================-->
-    <link rel="stylesheet" href="styles/nav.css">
-    <link rel="stylesheet" href="styles/header.css">
-    <link rel="stylesheet" href="styles/cortometraje.css">
-    <link rel="stylesheet" href="styles/personajes.css">
-    <link rel="stylesheet" href="styles/ods.css">
-    <link rel="stylesheet" href="styles/merch.css">
-    <link rel="stylesheet" href="styles/transmedia.css">
-    <link rel="stylesheet" href="styles/equipo.css">
-    <link rel="stylesheet" href="styles/ayuda.css">
+<!--=============================================================================
+    ICONOS Y ESTILOS CSS
+    -----------------------------------------------------------------------------
+    Se enlaza Font Awesome (estrellas de merchandising) y las hojas de estilo
+    específicas para cada componente o sección.
+=============================================================================-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles/stylenav.css">
+    <link rel="stylesheet" href="styles/styleods.css">
+    <link rel="stylesheet" href="styles/styletransmedia.css">
+    <link rel="stylesheet" href="styles/stylegrupo.css">
+    <link rel="stylesheet" href="styles/stylemercha.css">
+    <link rel="stylesheet" href="styles/mapa.css">
     <link rel="stylesheet" href="styles/footer.css">
-    <!--=================================================-->
-    <title>Realidades Ocultas</title>
 </head>
+
 <body>
 
-    <!--================================================
-    ================_ºApertura-Navº_================
-    ================================================-->
-    <nav class="nav" id="nav" aria-label="Navegación principal">
-        <a href="#inicio" class="logo">
-            <img src="elementos pagina web diseño/navbar/logo.png" alt="Realidades Ocultas">
+<!--=============================================================================
+    BARRA DE NAVEGACIÓN (NAV)
+    -----------------------------------------------------------------------------
+    Contiene los logotipos principales y los enlaces rápidos de navegación interna.
+=============================================================================-->
+<nav class="nav" id="nav">
+
+    <img src="img/logos/logoverde.png"
+         alt="Logo del proyecto"
+         class="logonavdos">
+
+    <img src="img/logos/logoverdesincirculo.png"
+         alt="Logo del proyecto"
+         class="logonav">
+
+    <!-- Botón hamburguesa -->
+    <button class="hamburguesa" id="hamburguesa"
+            aria-label="Abrir menú"
+            aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="navdiv" id="navdiv">
+        <ul class="navlista">
+            <li><a href="#ods-problematica">ODS y<br> Problemática</a></li>
+            <li><a href="#transmedia">Transmedia</a></li>
+            <li><a href="#mapa">Mapa<br>Interactivo</a></li>
+            <li><a href="#Equipo">Equipo</a></li>
+            <li><a href="#Mercha">Merchandising</a></li>
+            <li><a href="#Contacto">Contacto</a></li>
+        </ul>
+    </div>
+
+</nav>
+
+<!--=============================================================================
+    SECCIÓN DE CABECERA (HEADER) Y HERO
+    -----------------------------------------------------------------------------
+    Incluye el video de fondo en bucle y el título principal del proyecto.
+=============================================================================-->
+<header>
+    <video autoplay muted loop playsinline class="fondo-video">
+        <source src="img/entrevista 2.mp4" type="video/mp4">
+    </video>
+
+    <div class="contenido">
+        <div class="texto-header">
+            <h1>Ellos No Tienen Voz</h1>
+
+            <p>
+                En <strong>Ellos No Tienen Voz</strong> queremos
+                concientizar sobre las especies locales de Sabana Norte,
+                y cómo podemos contribuir a su protección.
+            </p>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<!--=============================================================================
+    SECCIÓN ODS Y PROBLEMÁTICA
+    -----------------------------------------------------------------------------
+    Explica el Objetivo de Desarrollo Sostenible 15 y la problemática ambiental en Chía.
+=============================================================================-->
+<section class="ods-problematica" id="ods-problematica">
+    <!-- Bloque ODS 15 -->
+    <div class="Karenpaga">
+        <div class="ods">
+            <img src="img/odsquince.png" alt="Icono ODS 15">
+            <div class="definición">
+                <h2>El Objetivo de Desarrollo Sostenible 15 (ODS 15): </h2>
+                <p>Vida de ecosistemas terrestres busca proteger, restaurar y promover el uso sostenible de los ecosistemas terrestres.</p>
+            </div>
+        </div>
+        <div class="listaods">
+            <h3>Sus metas principales son:</h3>
+            <ul>
+                <li>-Detener la pérdida de biodiversidad y evitar la extinción de especies en peligro.</li>
+                <li>-Luchar contra la desertificación y rehabilitar las tierras degradadas.</li>
+                <li>-Gestionar de forma sostenible los bosques y frenar la deforestación.</li>
+                <li>-Proteger los ecosistemas de montaña y los hábitats naturales.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bloque Problemática Local -->
+    <div class="Karenpaga">
+        <div class="listaproblemáticaprincipal">
+            <img src="img/fotoproblematica.jpeg" alt="Fotografía representativa de la problemática" class="imgproblemática">
+
+            <ul class="listaproblemática">
+                <li>La deforestación masiva</li>
+                <li>La caza furtiva y el tráfico de fauna</li>
+                <li>La desertificación y degradación del suelo</li>
+                <li>La propagación de especies exóticas invasoras</li>
+                <li>Los incendios forestales descontrolados</li>
+            </ul>
+        </div>
+        <div class="problematica">
+            <div class="gisselmuere">
+                <h2>Problemática</h2>
+                <p>La expansión urbana en Chía está transformando y 
+                   fragmentando los hábitats naturales, poniendo en 
+                   riesgo la biodiversidad y obligando a muchas especies 
+                   a desplazarse o adaptarse a entornos cada vez más 
+                   reducidos. Mientras la ciudad crece, muchos animales 
+                   pierden su hogar.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--=============================================================================
+    SECCIÓN TRANSMEDIA
+    -----------------------------------------------------------------------------
+    Espacio reservado para el cortometraje y componentes multiplataforma.
+=============================================================================-->
+<section class="transmedia" id="transmedia">
+    <div class="etiqueta">
+        <p>Transmedia</p>
+    </div>
+    <h2>UNA VOZ MUCHAS FORMAS</h2>
+
+    <div class="cortometraje">
+        <iframe
+            src="https://www.youtube.com/embed/zJSe5pxLHJs?si=3RR_FIs24m6tEPnw"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="redesymercha">
+        <a href="https://www.instagram.com/e_n_t_v?avpt=MW5hcWFmY2Vhc3B4cQ==" class="insta-link" target="_blank" rel="noopener noreferrer">
+            <div class="insta">
+                <img src="img/instagramtrans.jpeg" alt="Icono de Instagram" class="iconoinsta">
+            </div>
         </a>
 
-        <button class="menu-toggle" id="menu-toggle"
-            type="button" aria-label="Abrir menú"
-            aria-expanded="false" aria-controls="nav-menu">
-            <img src="https://img.icons8.com/?size=100&id=rMbrahPKXB5u&format=png&color=a9ed3d" alt="" aria-hidden="true">
-        </button>
-
-        <div class="nav-menu" id="nav-menu">
-            <ul class="nav-enlaces">
-                <li><a href="#cortometraje">Cortometraje</a></li>
-                <li><a href="#personajes">Personajes</a></li>
-                <li><a href="#investigacion">Investigación</a></li>
-                <li><a href="#transmedia">Transmedia</a></li>
-                <li><a href="#equipo">Equipo</a></li>
-            </ul>
-
-            <a href="#numayuda" class="boton-explorar" aria-label="Línea de ayuda #106">
-                <span class="numayuda">#106</span>
-            </a>
+        <div class="mercha">
+    <a href="#Mercha" class="mercha-link">
+        <div class="mercha-slider" id="track">
+            <img src="img/Muchamercha.jpg" alt="Colección de merchandising">
+            <img src="img/Merchamodelouno.jpg" alt="Modelo portando merchandising">
+            <img src="img/Merchamodelocuatro.jpg" alt="Modelo portando merchandising">
         </div>
-    </nav>
-    <!--================================================
-    ================_ºCierre-Navº_================
-    ================================================-->
+    </a>
+    <div class="mercha-controls">
+        <button type="button" id="prev" aria-label="Imagen anterior">‹</button>
+        <div class="mercha-dots" id="merchaDots" aria-label="Indicadores de diapositiva"></div>
+        <button type="button" id="next" aria-label="Imagen siguiente">›</button>
+    </div>
+</div>
+    </div>
+</section>
 
-    <!--================================================
-    ================_ºApertura-Headerº_================
-    ================================================-->
-    <header class="inicio" id="inicio">
-        <div class="inicio-content">
-            <button type="button">
-                <strong>Un proyecto transmedia</strong>
+<!--=============================================================================
+    SECCIÓN MAPA INTERACTIVO (BIODIVERSIDAD VALVANERA)
+    -----------------------------------------------------------------------------
+    Permite explorar los marcadores de fauna y añadir reportes ciudadanos.
+=============================================================================-->
+<section class="pagina-biodiversidad" id="mapa">
+  <div class="encabezado">
+    <p class="sobrelinea">BIODIVERSIDAD · VALVANERA</p>
+    <h1>Mapa interactivo de fauna</h1>
+    <p>Selecciona un marcador para conocer la especie. También puedes pulsar cualquier zona del mapa para añadir un avistamiento ciudadano.</p>
+  </div>
+
+  <div id="impacto" aria-labelledby="titulo-mapa">
+    <div class="barra-mapa">
+      <div>
+        <h2 id="titulo-mapa">Explora el territorio</h2>
+        <p>Marcadores verdes: especies · Marcadores dorados: aportes ciudadanos</p>
+      </div>
+      <span class="leyenda"><i class="punto-leyenda especie"></i> Especies <i class="punto-leyenda ciudadano"></i> Visitantes</span>
+    </div>
+
+    <!-- Contenedor del mapa de la reserva -->
+    <div class="mapa" id="mapaInteractivo" aria-label="Mapa interactivo de fauna">
+      <img class="imagenMapa" src="img/valvanera.png" alt="Mapa ilustrado de la reserva de Valvanera" onerror="this.style.display='none'; this.parentElement.classList.add('mapa-sin-imagen')">
+
+      <!-- Botones / Puntos interactivos de animales -->
+      <button class="punto punto1" type="button" style="top:15%;left:45%" data-animal="buho" aria-label="Búho orejudo">
+        <img src="img/Animalitos/Buho.png" alt="" class="animales">
+      </button>
+      <button class="punto punto2" type="button" style="top:30%;left:70%" data-animal="abeja" aria-label="Abeja sin aguijón">
+        <img src="img/Animalitos/Abeja.png" alt="">
+      </button>
+      <button class="punto punto3" type="button" style="top:75%;left:65%" data-animal="lagartija" aria-label="Lagartija andina">
+        <img src="img/Animalitos/lagartijo.png" alt="">
+      </button>
+      <button class="punto punto4" type="button" style="top:60%;left:25%" data-animal="zorro" aria-label="Zorro cangrejero">
+        <img src="img/Animalitos/lobo.png" alt="">
+      </button>
+      <button class="punto punto5" type="button" style="top:35%;left:82%" data-animal="tigrillo" aria-label="Tigrillo lanudo">
+        <img src="img/Animalitos/tigrillo.png" alt="">
+      </button>
+      <button class="punto punto6" type="button" style="top:48%;left:42%" data-animal="zariguella" aria-label="Zarigüeya">
+        <img src="img/Animalitos/zarihuella.png" alt="">
+      </button>
+      <button class="punto punto7" type="button" style="top:28%;left:22%" data-animal="curi" aria-label="Curí">
+        🐹
+      </button>
+      <button class="punto punto8" type="button" style="top:22%;left:58%" data-animal="tingua" aria-label="Tingua azul">
+        <img src="img/Animalitos/Pajaro.png" alt="">
+      </button>
+      <button class="punto punto9" type="button" style="top:52%;left:55%" data-animal="comadreja" aria-label="Comadreja">
+        <img src="img/Animalitos/nutria.png" alt="">
+      </button>
+    </div>
+    <p class="ayuda-mapa">💡 Pulsa un punto para abrir su ficha. Pulsa un espacio libre para dejar una nota o un avistamiento.</p>
+  </div>
+
+  <!-- Modal para mostrar la ficha informativa de cada especie -->
+  <div class="modal-overlay" id="modalFicha" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalNombre">
+    <article class="modal-card">
+      <button class="modal-cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+      <img id="modalImagen" class="modal-imagen" src="" alt="">
+      <div class="modal-contenido">
+        <span id="modalEstado" class="modal-badge">Estado</span>
+        <h2 id="modalNombre">Nombre de especie</h2>
+        <p id="modalCientifico" class="cientifico"></p>
+        <p id="modalDescripcion"></p>
+        <div class="modal-info-box"><h3>Hábitat</h3><p id="modalHabitat"></p></div>
+        <div class="modal-info-box"><h3>Amenazas</h3><p id="modalAmenazas"></p></div>
+        <div class="modal-info-box"><h3>¿Sabías que…?</h3><p id="modalCurioso"></p></div>
+        <button id="btnEliminarReporte" class="btn-eliminar" type="button" hidden>Eliminar mi nota</button>
+      </div>
+    </article>
+  </div>
+
+  <!-- Modal con formulario para añadir un avistamiento ciudadano -->
+  <div class="modal-overlay" id="modalFormulario" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="titulo-formulario">
+    <form class="modal-card formulario" id="formNuevoPunto">
+      <button class="modal-cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+      <div class="modal-contenido">
+        <span class="sobrelinea">PARTICIPACIÓN CIUDADANA</span>
+        <h2 id="titulo-formulario">Añadir un avistamiento</h2>
+        <p>Comparte lo que viste o una nota sobre este lugar.</p>
+        <label for="inputComentario">Comentario</label>
+        <textarea id="inputComentario" rows="4" maxlength="800" required placeholder="¿Qué observaste?..."></textarea>
+        <label for="inputImagen">Fotografía (opcional)</label>
+        <input id="inputImagen" type="file" accept="image/*">
+        <div class="acciones-formulario">
+          <button class="btn-secundario" type="button" data-cerrar>Cancelar</button>
+          <button class="btn-principal" type="submit">Guardar nota</button>
+        </div>
+        <p class="nota-privacidad">Las notas se guardan únicamente en este navegador mediante localStorage.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!--=============================================================================
+    SECCIÓN EQUIPO DE TRABAJO
+    -----------------------------------------------------------------------------
+    Muestra la fotografía grupal y los botones interactivos para cada integrante.
+=============================================================================-->
+<section class="Equipo" id="Equipo">
+
+    <!-- Fotografía grupal -->
+    <div class="grupo" id="grupo">
+        <img src="img/fotogrupalsinfondo.png" alt="Fotografía grupal del equipo" class="fotogrupo">
+    </div>
+
+    <!-- Botones de selección de miembros -->
+    <div class="miembros" id="miembros">
+        <div>
+            <button class="integrante" data-integrante="0">
+                <img src="img/Aleja.png" alt="Alejandra Guzmán" class="primerfotomiembro">
+                <p>Alejandra Guzmán</p>
             </button>
-
-            <h1>REALIDADES<br> <strong>OCULTAS</strong></h1>
-
-            <p>Detrás de cada historia existe una realidad que merece ser<br> escuchada.</p>
-            <a href="#cortometraje">
-                <button type="button">
-                    <strong>Explorar el proyecto</strong>
-                </button>
-            </a>
         </div>
-    </header>
-    <!--================================================
-    ================_ºCierre-Headerº_================
-    ================================================-->
-
-    <!--==============================================
-    ==========_ºApertura-Contenido-Generalº_==========
-    ================================================-->
-    <main>
-
-        <!--Separador-del-header-->
-        <section class="separador">
-            <!--Separador defectuoso, ESPERANDO CORRECCIONES-->
-        </section>
-        <!--Cierre-del-header-->
-
-        <!--Sección-del-cortometraje-->
-        <section class="cortometraje" id="cortometraje">
-            <div class="infoscorto">
-                <div class="infocortouno">
-                    <button type="button">
-                        01 / La historia
-                    </button>
-                    <h2>
-                        Una realidad por<br> <strong>descubrir</strong>
-                    </h2>
-                    <p>
-                        Cada historia esconde algo más allá de lo que vemos. Conoce el<br> cortometraje de Realidades Ocultas.
-                    </p>
-                </div>
-
-                <div class="infocortodos">
-                    <video src="elementos pagina web diseño/vid/teaser final.mp4" class="video" controls></video>
-                    <div class="dequevaestamondaa">
-                        <h2>
-                            ¿Qué hay detrás de la historia?
-                        </h2>
-                        <p>
-                            Una aproximación narrativa a las experiencias, los contextos y las consecuencias relacionadas con el consumo de sustancias psicoactivas.
-                        </p>
-
-                        <button type="button">
-                            Disponible en youtube
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--Cierre-del-cortometraje-->
-
-        <!--Sección-de-personajes-->
-        <section class="personajes" id="personajes">
-    <div class="partedos">
-        <p class="personajes-kicker"><strong>02/Las personas</strong></p>
-        <h2>Detrás de cada historia</h2>
-        <p class="personajes-lead">
-            Conoce a los personajes, sus experiencias y las realidades que atraviesan.
-        </p>
-    </div>
-
-    <div class="personajestodos">
-        <!-- Personaje uno -->
-        <article class="character chuno">
-            <div class="character-media">
-                <img
-                    src="elementos pagina web diseño/fichas de personajes/formato nicolas-8.png"
-                    alt="Ficha de Nicolás"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="character-body">
-                <p>Una historia marcada por decisiones que transformaron su realidad.</p>
-                <a class="character-link" href="claveexpedientes/personaje1/personaje1.html">
-                    Descubre su historia →
-                </a>
-            </div>
-        </article>
-
-        <!-- Personaje dos -->
-        <article class="character chdos">
-            <div class="character-media">
-                <img
-                    src="elementos pagina web diseño/fichas de personajes/formato daniel-8.png"
-                    alt="Ficha de Daniel"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="character-body">
-                <p>Una historia marcada por decisiones que transformaron su realidad.</p>
-                <a class="character-link" href="claveexpedientes/personaje2/personaje2.html">
-                    Descubre su historia →
-                </a>
-            </div>
-        </article>
-
-        <!-- Personaje tres -->
-        <article class="character chtres">
-            <div class="character-media">
-                <img
-                    src="elementos pagina web diseño/fichas de personajes/formato laura-8.png"
-                    alt="Ficha de Laura"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="character-body">
-                <p>
-                    Una experiencia que revela aquello que muchas veces no se cuenta.
-                </p>
-                <a class="character-link" href="claveexpedientes/personaje3/personaje3.html">
-                    Descubre su historia →
-                </a>
-            </div>
-        </article>
-
-        <!-- Personaje cuatro -->
-        <article class="character chcuatro character--oculto">
-            <div class="character-media">
-                <img
-                    src="elementos pagina web diseño/fichas de personajes/formato oculto-8.png"
-                    alt="Expediente oculto"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="character-body">
-                <p>Un archivo restringido esperando ser abierto.</p>
-                <a class="character-link" href="claveexpedientes/personaje4/personaje4.html">
-                    Descubre su historia →
-                </a>
-            </div>
-        </article>
-    </div>
-</section>
-<!--Cierre-de-personajes-->
-
-        <!--Sección-de-la-ODS-->
-        <section class="ods" id="investigacion">
-            <div class="apertura">
-                <div class="arribaapertura fuga" id="fuga">
-                    <p>Expediente confidencial</p>
-                    <h3>
-                        <strong>ODS</strong> 3.5
-                    </h3>
-                </div>
-
-                <div class="expansióndedominio" id="expansiondedominio">
-                    <div class="barrera">
-                        <div class="metaods">
-                            <div class="how">
-                                <h2 class="ho">¿Cuál es la meta</h2>
-                                <h2 class="w">de la ODS 3.5?</h2>
-                                <p>
-                                    Fortalecer la prevención y el tratamiento del abuso de sustancias adictivas, incluido el consumo nocivo de alcohol.
-                                </p>
-                            </div>
-                            <div>
-                                <img src="elementos pagina web diseño/elementos ods/ods foto.png" alt="ODS 3.5">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="golpeseguro">
-                        <div class="Problematica divods">
-                            <div class="problematica-texto">
-                                <p>
-                                    01 / La problemática
-                                </p>
-                                <h2>La Problemática</h2>
-                                <p>
-                                    El abuso de sustancias —incluyendo drogas ilícitas y el consumo nocivo de alcohol— es una crisis global de salud que destruye vidas, desgasta el entorno familiar y frena el desarrollo de las comunidades.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="Reconocer divods">
-                            <div class="problematica-texto">
-                                <p>
-                                    02 / Reconocer
-                                </p>
-                                <h2>Más allá de los síntomas</h2>
-                                <p>
-                                    Comprender una situación implica mirar también las experiencias, emociones y circunstancias que atraviesan las personas. El estigma dificulta la búsqueda oportuna de ayuda.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="actuar divods">
-                            <div class="problematica-texto">
-                                <p>
-                                    03 / Actuar
-                                </p>
-                                <h2>Prevención y apoyo</h2>
-                                <p>
-                                    La información responsable, la prevención y el acceso oportuno a atención profesional ayudan a construir entornos de apoyo.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="abajoapertura fuga" id="fuga-abajo">
-                    <button type="button" id="apertura"><strong>Expediente</strong></button>
-                    <p>Abre el expediente para abrir la investigación</p>
-                </div>
-            </div>
-        </section>
-        <!--Cierre-del-ods-->
-
-        <!--Sección-de-mercha-->
-<section class="mercha" id="merch">
-    <div class="merch-encabezado">
-        <p class="etiqueta">03.5 / Soporte Físico</p>
-        <h2>Merchandising Oficial</h2>
-        <p class="merch-lead">
-            Lleva parte de la historia contigo. Cada producto apoya la
-            difusión y el acceso a recursos de ayuda de Realidades Ocultas.
-        </p>
-    </div>
-
-    <div class="merch-grid">
-        <!-- Producto 1: Saco -->
-        <article class="tarjeta-merch">
-            <div class="merch-imagen">
-                <img
-                    src="elementos pagina web diseño/mercha/buso-100.jpg"
-                    alt="Saco con Capucha"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="merch-info">
-                <h3>Saco con Capucha</h3>
-                <p class="precio">$ 85.000 COP</p>
-                <p class="descripcion-producto">Diseño exclusivo bordado con la identidad del proyecto.</p>
-
-                <div class="contador-container">
-                    <label for="cant-saco">Cantidad:</label>
-                    <input type="number" id="cant-saco" class="input-cantidad" min="0" step="1" value="0" data-precio="85000">
-                </div>
-            </div>
-        </article>
-
-        <!-- Producto 2: Taza Mágica -->
-        <article class="tarjeta-merch">
-            <div class="merch-imagen">
-                <img
-                    src="elementos pagina web diseño/mercha/pocillo magico-100.jpg"
-                    alt="Taza Mágica"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="merch-info">
-                <h3>Taza Mágica</h3>
-                <p class="precio">$ 35.000 COP</p>
-                <p class="descripcion-producto">Revela un mensaje oculto al verter líquido caliente.</p>
-
-                <div class="contador-container">
-                    <label for="cant-taza">Cantidad:</label>
-                    <input type="number" id="cant-taza" class="input-cantidad" min="0" step="1" value="0" data-precio="35000">
-                </div>
-            </div>
-        </article>
-
-        <!-- Producto 3: Bolsa de tela -->
-        <article class="tarjeta-merch">
-            <div class="merch-imagen">
-                <img
-                    src="elementos pagina web diseño/mercha/tote bag-100.jpg"
-                    alt="Bolsa de Tela"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-            <div class="merch-info">
-                <h3>Bolsa de Tela (Tote Bag)</h3>
-                <p class="precio">$ 25.000 COP</p>
-                <p class="descripcion-producto">Lona ecológica resistente con el manifiesto impreso.</p>
-
-                <div class="contador-container">
-                    <label for="cant-bolsa">Cantidad:</label>
-                    <input type="number" id="cant-bolsa" class="input-cantidad" min="0" step="1" value="0" data-precio="25000">
-                </div>
-            </div>
-        </article>
-    </div>
-
-    <!-- Cotizador en tiempo real -->
-    <div class="merch-cotizador">
-        <div class="cotizador-caja">
-            <h3>Resumen de Cotización</h3>
-            <p>Total estimado para la presentación:</p>
-            <div id="total-cotizacion" class="total-precio" aria-live="polite">$ 0 COP</div>
-        </div>
-    </div>
-</section>
-        <!--Cierre-de-mercha-->
-
-<!-- Sección de transmedia -->
-<section class="transmedia" id="transmedia">
-    <div class="encabezado-seccion">
-        <h2 class="titulo-trans">Una Historia Que<br><strong>Trasciende</strong> La<br>Pantalla</h2>
-        <p>
-            Cada plataforma aporta una perspectiva diferente
-            y permite descubrir nuevas partes de la historia.
-        </p>
-    </div>
-
-    <div class="transmedia-grid">
-        <article class="tarjeta-transmedia">
-            <span class="transmedia-numero">01</span>
-            <h3>Instagram</h3>
-            <p>
-                Conoce a los personajes a través de sus
-                publicaciones, experiencias y pistas.
-            </p>
-            <a class="transmedia-enlace" href="https://www.instagram.com/realidades__ocultas_?mdxt=bW5kMDRyYnZuYnE5" target="_blank" rel="noopener noreferrer">
-                Explorar Instagram →
-            </a>
-        </article>
-
-        <article class="tarjeta-transmedia">
-            <span class="transmedia-numero">02</span>
-            <h3>YouTube</h3>
-            <p>
-                Descubre la experiencia audiovisual y
-                profundiza en la historia del cortometraje.
-            </p>
-            <!-- Asegúrate de tener id="cortometraje" en tu sección/reproductor o coloca aquí tu URL de YouTube -->
-            <a class="transmedia-enlace" href="#cortometraje">
-                Ver contenido audiovisual →
-            </a>
-        </article>
-    </div>
-</section>
-<!-- Cierre de transmedia -->
-
-<!-- Sección de créditos -->
-<section class="creditos" id="equipo">
-    <div class="encabezado-seccion-dos">
-        <p class="etiquetatres">05 / CRÉDITOS</p>
-        <h2 class="equipodetras">Detrás de Realidades Ocultas</h2>
-        <p class="creditos-lead">
-            Un proyecto construido a partir de diferentes
-            miradas, habilidades y formas de contar historias.
-        </p>
-    </div>
-
-    <div class="equipo-grid">
-        <!-- Tarjeta 1: Jose -->
-        <article class="tarjeta-equipo" tabindex="0" aria-label="Jose - Ver portafolio y contacto">
-            <div class="tarjeta-interna">
-                <div class="cara frontal">
-                    <img
-                        src="elementos pagina web diseño/fotos integrantes/foto jose.png"
-                        alt="Jose"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span class="indicador-giro" aria-hidden="true">↻</span>
-                </div>
-                <div class="cara trasera">
-                    <span class="rol-integrante">Dirección & Desarrollo Web</span>
-                    <h3>Jose</h3>
-                    <p>Portafolio y contacto</p>
-                    <div class="enlaces-integrante">
-                        <a href="#" target="_blank" rel="noopener noreferrer">Portafolio →</a>
-                        <a href="mailto:correo@ejemplo.com">Contacto →</a>
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <!-- Tarjeta 2: Gissel -->
-        <article class="tarjeta-equipo" tabindex="0" aria-label="Gissel - Ver portafolio y contacto">
-            <div class="tarjeta-interna">
-                <div class="cara frontal">
-                    <img
-                        src="elementos pagina web diseño/fotos integrantes/foto gissel.png"
-                        alt="Gissel"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span class="indicador-giro" aria-hidden="true">↻</span>
-                </div>
-                <div class="cara trasera">
-                    <span class="rol-integrante">Diseño & Guion</span>
-                    <h3>Gissel</h3>
-                    <p>Portafolio y contacto</p>
-                    <div class="enlaces-integrante">
-                        <a href="#" target="_blank" rel="noopener noreferrer">Portafolio →</a>
-                        <a href="mailto:correo@ejemplo.com">Contacto →</a>
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <!-- Tarjeta 3: Kevin -->
-        <article class="tarjeta-equipo" tabindex="0" aria-label="Kevin - Ver portafolio y contacto">
-            <div class="tarjeta-interna">
-                <div class="cara frontal">
-                    <img
-                        src="elementos pagina web diseño/fotos integrantes/foto kevin.png"
-                        alt="Kevin"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span class="indicador-giro" aria-hidden="true">↻</span>
-                </div>
-                <div class="cara trasera">
-                    <span class="rol-integrante">Animación & Edición</span>
-                    <h3>Kevin</h3>
-                    <p>Portafolio y contacto</p>
-                    <div class="enlaces-integrante">
-                        <a href="#" target="_blank" rel="noopener noreferrer">Portafolio →</a>
-                        <a href="mailto:correo@ejemplo.com">Contacto →</a>
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <!-- Tarjeta 4: Juan -->
-        <article class="tarjeta-equipo" tabindex="0" aria-label="Juan - Ver portafolio y contacto">
-            <div class="tarjeta-interna">
-                <div class="cara frontal">
-                    <img
-                        src="elementos pagina web diseño/fotos integrantes/foto juan.png"
-                        alt="Juan"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span class="indicador-giro" aria-hidden="true">↻</span>
-                </div>
-                <div class="cara trasera">
-                    <span class="rol-integrante">Producción Audiovisual</span>
-                    <h3>Juan</h3>
-                    <p>Portafolio y contacto</p>
-                    <div class="enlaces-integrante">
-                        <a href="#" target="_blank" rel="noopener noreferrer">Portafolio →</a>
-                        <a href="mailto:correo@ejemplo.com">Contacto →</a>
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <!-- Tarjeta 5: Daniela -->
-        <article class="tarjeta-equipo" tabindex="0" aria-label="Daniela - Ver portafolio">
-            <div class="tarjeta-interna">
-                <div class="cara frontal">
-                    <img
-                        src="elementos pagina web diseño/fotos integrantes/foto daniela.png"
-                        alt="Daniela"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span class="indicador-giro" aria-hidden="true">↻</span>
-                </div>
-                <div class="cara trasera">
-                    <span class="rol-integrante">Diseño Sonoro & Audio</span>
-                    <h3>Daniela</h3>
-                    <p>Portafolio</p>
-                    <div class="enlaces-integrante">
-                        <a href="#" target="_blank" rel="noopener noreferrer">Portafolio →</a>
-                    </div>
-                </div>
-            </div>
-        </article>
-    </div>
-</section>
-<!-- Cierre de créditos -->
-
         <div>
-            <img src="elementos pagina web diseño/separadores/separador 2-8.png" alt="" class="separador2">
+            <button class="integrante" data-integrante="1">
+                <img src="img/cattronicsflo.jpeg" alt="Julián Niño" class="primerfotomiembro">
+                <p>Julián Niño</p>
+            </button>
         </div>
-
-<!-- Sección de ayuda -->
-<section class="ayuda" id="numayuda">
-    <div class="ayuda-contenido">
-        <div class="ayuda-texto">
-            <p class="etiquetados"><strong>INFORMACIÓN Y ORIENTACIÓN</strong></p>
-            <h2>Buscar ayuda también es parte de la historia.</h2>
-            <p class="ayuda-descripcion">
-                Si tú o alguien cercano necesita orientación,
-                consulta recursos y canales de atención confiables.
-            </p>
-            <p class="etiquetados">
-                <strong>
-                    El número oficial de apoyo es el #106.
-                </strong>
-            </p>
+        <div>
+            <button class="integrante" data-integrante="2">
+                <img src="img/Wendy.jpeg" alt="Wendy Ovalle" class="primerfotomiembro">
+                <p>Wendy Ovalle</p>
+            </button>
         </div>
-
-        <div class="ayuda-visual">
-            <img
-                src="elementos pagina web diseño/personaje 106/106 personaje-8.png"
-                alt="Personaje de apoyo línea 106"
-                loading="lazy"
-                decoding="async"
-            >
+        <div>
+            <button class="integrante" data-integrante="3">
+                <img src="img/Gabriela.png" alt="Gabriela Castillo" class="primerfotomiembro">
+                <p>Gabriela Castillo</p>
+            </button>
+        </div>
+        <div>
+            <button class="integrante" data-integrante="4">
+                <img src="img/David.jpeg" alt="David Báez" class="primerfotomiembro">
+                <p>David Báez</p>
+            </button>
         </div>
     </div>
-</section>
-<!-- Cierre de ayuda -->
 
-    </main>
-    <!--==============================================
-    ==========_ºCierre-Contenido-Generalº_==========
-    ================================================-->
-
-    <footer>
-        <img src="elementos pagina web diseño/elementos pie de pagina/-contacto- pie de pagina.png" alt="Contacto">
-        <div>
-            <a href="https://www.instagram.com/realidades__ocultas_?mdxt=bW5kMDRyYnZuYnE5" target="_blank" rel="noopener noreferrer">
-                <img src="elementos pagina web diseño/elementos pie de pagina/instagram.png" alt="Instagram">
-            </a>
-            <a href="#cortometraje" aria-label="YouTube">
-                <img src="elementos pagina web diseño/elementos pie de pagina/youtube.png" alt="YouTube">
-            </a>
+    <!-- Contenedor flotante / escenario para la presentación narrativa de cada integrante -->
+    <div class="presentacion-equipo" id="presentacionEquipo" aria-hidden="true">
+        <div class="escenario-equipo">
+            <button type="button" class="cerrar-presentacion" id="cerrarPresentacion">
+                ← Volver al equipo
+            </button>
+            <div class="escenas-equipo" id="escenasEquipo"></div>
         </div>
+    </div>
 
-        <p>
-            © 2026 Realidades Ocultas. Todos los derechos reservados.
+</section>
+
+<!--=============================================================================
+    SECCIÓN MERCHANDISING (TIENDA / PRODUCTOS)
+    -----------------------------------------------------------------------------
+    Catálogo de productos de la campaña ecológica (gorras, libretas, lápices, etc.).
+=============================================================================-->
+<section class="products Mercha" id="Mercha">
+    <div class="mercha-header">
+        <h2>Merchandising</h2>
+        <p class="mercha-subtitle">
+            Cada compra apoya directamente la conservación de la fauna y los ecosistemas de la Sabana Norte.
         </p>
-    </footer>
+    </div>
 
-    <script src="scripts/nav.js"></script>
-    <script src="scripts/ods.js"></script>
-    <script src="scripts/mercha.js"></script>
-    <script src="scripts/creditos.js"></script>
+    <div class="products-grid">
+        <!-- Producto 1: Bolsa de tela (Tote bag) -->
+        <article class="product">
+            <div class="product-media">
+                <img src="img/bolsamercha.png" alt="Tote bag de tela ecológica" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h4>Tote bag</h4>
+                <p class="product-text">Lleva contigo la causa y apoya la conservación de la fauna local.</p>
+                <div class="rating" aria-label="Calificación de 5 de 5 estrellas">
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                </div>
+                <div class="price">
+                    <p class="current-price">$58.500</p>
+                </div>
+                <button class="btn-add" type="button" data-id="1">Agregar al carrito</button>
+            </div>
+        </article>
+
+        <!-- Producto 2: Libreta -->
+        <article class="product">
+            <div class="product-media">
+                <img src="img/Merchalibreta.jpeg" alt="Libreta ecológica sobre biodiversidad" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h4>Libreta</h4>
+                <p class="product-text">Ideal para tus notas y apuntes sobre biodiversidad y ODS 15.</p>
+                <div class="rating" aria-label="Calificación de 5 de 5 estrellas">
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                </div>
+                <div class="price">
+                    <p class="current-price">$33.500</p>
+                </div>
+                <button class="btn-add" type="button" data-id="2">Agregar al carrito</button>
+            </div>
+        </article>
+
+        <!-- Producto 3: Carcasa para celular -->
+        <article class="product">
+            <div class="product-media">
+                <img src="img/celularcito.jpg" alt="Carcasa para celular con diseño ambiental" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h4>Carcasa para celular</h4>
+                <p class="product-text">Protege tu teléfono mientras concientizas sobre la sabana norte.</p>
+                <div class="rating" aria-label="Calificación de 5 de 5 estrellas">
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                </div>
+                <div class="price">
+                    <p class="current-price">$42.000</p>
+                </div>
+                <button class="btn-add" type="button" data-id="3">Agregar al carrito</button>
+            </div>
+        </article>
+
+        <!-- Producto 4: Vaso térmico -->
+        <article class="product">
+            <div class="product-media">
+                <img src="img/vasomercha.jpg" alt="Vaso térmico reutilizable" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h4>Vaso térmico</h4>
+                <p class="product-text">Mantén tus bebidas favoritas a la temperatura ideal todos los días.</p>
+                <div class="rating" aria-label="Calificación de 5 de 5 estrellas">
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                </div>
+                <div class="price">
+                    <p class="current-price">$50.000</p>
+                </div>
+                <button class="btn-add" type="button" data-id="4">Agregar al carrito</button>
+            </div>
+        </article>
+
+        <!-- Producto 5: Gorra -->
+        <article class="product">
+            <div class="product-media">
+                <img src="img/gorramercha.jpeg" alt="Gorra de merchandising ambiental" loading="lazy">
+            </div>
+            <div class="product-info">
+                <h4>Gorra</h4>
+                <p class="product-text">Estilo y conciencia ambiental unidos para proteger nuestra fauna.</p>
+                <div class="rating" aria-label="Calificación de 5 de 5 estrellas">
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star icon-star" aria-hidden="true"></i>
+                </div>
+                <div class="price">
+                    <p class="current-price">$42.000</p>
+                </div>
+                <button class="btn-add" type="button" data-id="5">Agregar al carrito</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+</main>
+
+<!--=============================================================================
+    PIE DE PÁGINA (FOOTER / CONTACTO)
+    -----------------------------------------------------------------------------
+    Contiene enlaces a redes sociales oficiales y el logotipo institucional en blanco.
+=============================================================================-->
+<footer id="Contacto">
+    <div class="redes">
+        <h3>Contactanos</h3>
+        <div class="redicon">
+            <!-- Enlace a canal de YouTube -->
+            <div class="rede">
+                <a href="https://youtube.com/@ellosnotienenvoz?si=5AjnfWzXns_1iFwt">
+                    <img src="https://img.icons8.com/?size=100&id=62852&format=png&color=FFFFFF" alt="YouTube" class="icons">
+                </a>
+            </div>
+            <!-- Enlace a perfil de Instagram -->
+            <div class="rede">
+                <a href="https://www.instagram.com/e_n_t_v?psln=MW9iZ3VjeWs2c2k0cA==">
+                    <img src="https://img.icons8.com/?size=100&id=59813&format=png&color=FFFFFF" alt="Instagram" class="icons">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logotipo institucional del pie de página -->
+    <div class="imagenlogoblanco">
+        <img src="img/logos/ESTE SIIIIIIIIIIIIIIIIIII.png" alt="Logotipo blanco" class="logofooter">
+    </div>
+</footer>
+
+<!--=============================================================================
+    SCRIPTS DE JAVASCRIPT
+    -----------------------------------------------------------------------------
+    Se enlazan los controladores de comportamiento e interactividad del sitio.
+=============================================================================-->
+<script src="scripts/scripnav.js"></script>
+<script src="scripts/mercha.js"></script>
+<script src="scripts/mapa.js"></script>
+<script src="scripts/miembros.js"></script>
+
 </body>
 </html>
